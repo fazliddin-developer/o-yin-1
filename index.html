@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Virtual Betting Mobile</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+  <div id="auth">
+    <h2>Virtual Betting</h2>
+    <input type="text" id="username" placeholder="Username">
+    <button onclick="register()">Start</button>
+  </div>
+
+  <div id="app" class="hidden">
+    <h3>👤 <span id="userDisplay"></span></h3>
+    <p class="balance">💰 <span id="balance"></span> coins</p>
+
+    <div class="match">
+      <h3>Team A ⚔️ Team B</h3>
+      <input type="number" id="betAmount" placeholder="Bet amount">
+      
+      <button class="teamA" onclick="bet('A')">Bet Team A</button>
+      <button class="teamB" onclick="bet('B')">Bet Team B</button>
+    </div>
+
+    <h3 id="result"></h3>
+    <button class="reset" onclick="resetGame()">Reset</button>
+  </div>
+
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
